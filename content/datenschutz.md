@@ -4,15 +4,15 @@ date = 2023-11-15T16:39:25Z
 draft = false
 
 # ENTWURF: Wortlaut vor Veröffentlichung rechtlich prüfen lassen.
-# Annahmen, die der Code nicht belegt (dieser Block erscheint nicht auf der Website):
-# [A1] Umami läuft selbst betrieben auf einem Server bei Hetzner.
-# [A2] Mit Hetzner besteht ein AVV; das Cloudflare-DPA gilt für das genutzte Konto.
+# Vom Betreiber am 28.12.2026 bestätigt: Umami läuft auf eigener Hardware, Cloudflare Web Analytics
+# ist eingeschaltet, krcke.de protokolliert nichts.
+# Offene Annahmen (dieser Block erscheint nicht auf der Website):
+# [A1] Die eigene Hardware steht nicht bei einem Hosting-Anbieter.
+# [A2] Das Cloudflare-DPA gilt für das genutzte Konto.
 # [A3] Umami läuft mit Standardeinstellungen: monatlich wechselnder Salt, keine IP-Speicherung,
 #      kein Session-Recorder.
 # [A4] Für Umami-Daten gibt es keine feste Löschfrist.
-# [A5] Cloudflare Web Analytics bleibt eingeschaltet (auf beiden Websites am 28.12.2026 aktiv).
-# [A6] krcke.de ist ein eigener Kurzlink-Dienst hinter Cloudflare; ob er Aufrufe protokolliert, ist nicht bekannt.
-# [A7] Umami und Cloudflare Web Analytics stützen sich auf Art. 6 Abs. 1 lit. f DSGVO ohne Einwilligung (§ 25 TDDDG prüfen).
+# [A5] Umami und Cloudflare Web Analytics stützen sich auf Art. 6 Abs. 1 lit. f DSGVO ohne Einwilligung (§ 25 TDDDG prüfen).
 +++
 
 ## 1. Datenschutz auf einen Blick Allgemeine Hinweise
@@ -37,7 +37,7 @@ Beim Besuch dieser Website wird die Nutzung statistisch ausgewertet. Dafür setz
 Detaillierte Informationen dazu finden Sie im Abschnitt „Analyse-Tools“ dieser Datenschutzerklärung.
 
 ## 2. Hosting
-Wir hosten die Inhalte unserer Website und die zugehörigen Dienste bei folgenden Anbietern:
+Wir hosten die Inhalte unserer Website bei folgendem Anbieter:
 
 ### Cloudflare Pages
 Diese Website wird über Cloudflare Pages ausgeliefert. Anbieter ist die Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, USA (nachfolgend Cloudflare).  
@@ -47,13 +47,8 @@ Dabei können personenbezogene Daten in die USA und andere Drittstaaten übertra
 Details entnehmen Sie der Datenschutzerklärung von Cloudflare:
 https://www.cloudflare.com/de-de/privacypolicy/.
 
-### Hetzner
-Unser Analyseprogramm Umami (siehe Abschnitt „Analyse-Tools“) betreiben wir auf einem Server der Hetzner Online GmbH, Industriestr. 25, 91710 Gunzenhausen (nachfolgend Hetzner). Beim Abruf des Analyse-Skripts und bei der Übermittlung der Nutzungsdaten wird Ihre IP-Adresse über das Netzwerk von Cloudflare an diesen Server übertragen. Details entnehmen Sie der Datenschutzerklärung von Hetzner:
-https://www.hetzner.com/de/rechtliches/datenschutz.  
-Die Verwendung von Hetzner erfolgt auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO. Wir haben ein berechtigtes Interesse an einem zuverlässigen Betrieb unserer Dienste.
-
 ### Auftragsverarbeitung
-Wir haben mit den oben genannten Anbietern Verträge über Auftragsverarbeitung (AVV) geschlossen. Hierbei handelt es sich um datenschutzrechtlich vorgeschriebene Verträge, die gewährleisten, dass die Anbieter die personenbezogenen Daten unserer Websitebesucher nur nach unseren Weisungen und unter Einhaltung der DSGVO verarbeiten.
+Wir haben einen Vertrag über Auftragsverarbeitung (AVV) zur Nutzung des oben genannten Dienstes geschlossen. Hierbei handelt es sich um einen datenschutzrechtlich vorgeschriebenen Vertrag, der gewährleistet, dass dieser die personenbezogenen Daten unserer Websitebesucher nur nach unseren Weisungen und unter Einhaltung der DSGVO verarbeitet.
 
 ## 3. Allgemeine Hinweise und Pflichtinformationen Datenschutz
 Die Betreiber dieser Seiten nehmen den Schutz Ihrer persönlichen Daten sehr ernst. Wir behandeln Ihre personenbezogenen Daten vertraulich und entsprechend den gesetzlichen Datenschutzvorschriften sowie dieser Datenschutzerklärung.
@@ -132,14 +127,14 @@ https://www.whatsapp.com/legal/privacy-policy-eea.
 
 ### Link zu Instagram und Kurzlinks
 Diese Website verlinkt auf unser Profil bei Instagram. Anbieter ist die Meta Platforms Ireland Limited, Merrion Road, Dublin 4, D04 X2K5, Irland. Es handelt sich um einen einfachen Link, nicht um ein eingebettetes Plugin. Daten werden erst an Instagram übertragen, wenn Sie ihn anklicken.  
-Die Links zu WhatsApp und Instagram führen über unseren Kurzlink-Dienst unter krcke.de, der Sie direkt weiterleitet. Dieser Dienst wird ebenfalls über Cloudflare ausgeliefert. Dabei wird technisch bedingt Ihre IP-Adresse verarbeitet. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse liegt in dauerhaft gültigen, einfach pflegbaren Links.  
+Die Links zu WhatsApp und Instagram führen über unseren Kurzlink-Dienst unter krcke.de, der Sie direkt weiterleitet. Dieser Dienst wird ebenfalls über Cloudflare ausgeliefert. Dabei wird technisch bedingt Ihre IP-Adresse verarbeitet; wir selbst protokollieren die Aufrufe nicht. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse liegt in dauerhaft gültigen, einfach pflegbaren Links.  
 Details entnehmen Sie der Datenschutzerklärung von Instagram:
 https://privacycenter.instagram.com/policy/.
 
 ## 5. Analyse-Tools
 
 ### Umami
-Diese Website nutzt die Open-Source-Software Umami, um die Nutzung der Website statistisch auszuwerten. Wir betreiben Umami selbst unter umami.diekruecke.cloud. Die Analysedaten werden nicht an den Hersteller von Umami weitergegeben.  
+Diese Website nutzt die Open-Source-Software Umami, um die Nutzung der Website statistisch auszuwerten. Wir betreiben Umami selbst auf eigener Hardware unter umami.diekruecke.cloud. Die Analysedaten werden nicht an den Hersteller von Umami weitergegeben. Die Verbindung zu unserem Server läuft über das Netzwerk von Cloudflare (siehe Abschnitt „Hosting“); dabei wird Ihre IP-Adresse verarbeitet.  
 Beim Aufruf einer Seite lädt Ihr Browser ein Skript von diesem Server und übermittelt folgende Daten:
 
 - aufgerufene Seite, Seitentitel und zuvor besuchte Seite (Referrer)
