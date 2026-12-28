@@ -2,16 +2,6 @@
 title = 'Datenschutzerklärung'
 date = 2023-11-15T16:39:25Z
 draft = false
-
-# ENTWURF: Wortlaut vor Veröffentlichung rechtlich prüfen lassen.
-# Vom Betreiber am 28.12.2026 bestätigt: Umami läuft auf eigener Hardware, Cloudflare Web Analytics
-# ist eingeschaltet, krcke.de protokolliert nichts, Umami-Daten werden 12 Monate aufbewahrt.
-# Offene Annahmen (dieser Block erscheint nicht auf der Website):
-# [A1] Die eigene Hardware steht nicht bei einem Hosting-Anbieter.
-# [A2] Das Cloudflare-DPA gilt für das genutzte Konto.
-# [A3] Umami läuft mit Standardeinstellungen: monatlich wechselnder Salt, keine IP-Speicherung,
-#      kein Session-Recorder.
-# [A4] Umami und Cloudflare Web Analytics stützen sich auf Art. 6 Abs. 1 lit. f DSGVO ohne Einwilligung (§ 25 TDDDG prüfen).
 +++
 
 ## 1. Datenschutz auf einen Blick Allgemeine Hinweise
