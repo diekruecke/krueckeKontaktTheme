@@ -2,6 +2,8 @@
 title = 'Privacy Policy'
 date = 2023-11-15T16:39:25Z
 draft = false
+
+# Übersetzung von content/datenschutz.md (Entwurf, Commit 067e7c2). Nur zusammen mit der deutschen Fassung veröffentlichen.
 slug = 'privacy-policy'
 +++
 
@@ -15,26 +17,29 @@ Who is responsible for data collection on this website?
 Data processing on this website is carried out by the website operator. You can find the operator's contact details in the section "Information on the controller" in this privacy policy.
 
 ### How do we collect your data?
-Some data is collected when you provide it to us. This may, for example, be data that you enter in a contact form.
-Other data is collected by our IT systems automatically or with your consent when you visit the website. This is primarily technical data (e.g. internet browser, operating system or time of page access). This data is collected automatically as soon as you enter this website.
+Some data is collected when you provide it to us. This may, for example, be data that you share with us by email, telephone or WhatsApp.
+Other data is collected automatically by our IT systems or those of our service providers when you visit the website. This is primarily technical data (e.g. internet browser, operating system or time of page access). This data is collected automatically as soon as you enter this website.
 
 ### What do we use your data for?
-Some of the data is collected to ensure that the website is provided without errors. Other data may be used to analyse your user behaviour.
+Some of the data is collected to ensure that the website is provided without errors. Other data is used for the statistical evaluation of the use of this website.
 
 ### What rights do you have regarding your data?
 You have the right to obtain information about the origin, recipients and purpose of your stored personal data free of charge at any time. You also have the right to request the rectification or erasure of this data. If you have given consent to data processing, you can withdraw this consent at any time with effect for the future. You also have the right, under certain circumstances, to request the restriction of the processing of your personal data. Furthermore, you have the right to lodge a complaint with the competent supervisory authority. You can contact us at any time about this and any other questions on the subject of data protection.
 
 ### Analysis tools and third-party tools
-When you visit this website, your browsing behaviour may be statistically evaluated. This is done primarily using so-called analysis programs.
-You can find detailed information about these analysis programs in the following privacy policy.
+When you visit this website, its use is statistically evaluated. For this purpose we use the analysis programs Umami and Cloudflare Web Analytics.
+You can find detailed information about this in the section "Analysis tools" of this privacy policy.
 
 ## 2. Hosting
 We host the content of our website with the following provider:
 
-### Hetzner
-The provider is Hetzner Online GmbH, Industriestr. 25, 91710 Gunzenhausen, Germany (hereinafter Hetzner). For details, please refer to Hetzner's privacy policy:
-https://www.hetzner.com/de/rechtliches/datenschutz.
-Hetzner is used on the basis of Art. 6(1)(f) GDPR. We have a legitimate interest in our website being presented as reliably as possible. Where corresponding consent has been requested, processing takes place exclusively on the basis of Art. 6(1)(a) GDPR and Section 25(1) TTDSG, insofar as the consent covers the storage of cookies or access to information on the user's device (e.g. device fingerprinting) within the meaning of the TTDSG. Consent can be withdrawn at any time.
+### Cloudflare Pages
+This website is delivered via Cloudflare Pages. The provider is Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, USA (hereinafter Cloudflare).  
+When you access this website, your browser establishes a connection to Cloudflare's global server network. In doing so, Cloudflare processes technically necessary connection data, in particular your IP address, the date and time of access, the address accessed and information about your browser and operating system. The processing serves the delivery, stability and security of the website.  
+Cloudflare is used on the basis of Art. 6(1)(f) GDPR. We have a legitimate interest in our website being presented as reliably and securely as possible.  
+Personal data may be transferred to the USA and other third countries in the process. According to its own information, Cloudflare is certified under the EU-US Data Privacy Framework (DPF). For transfers not covered by the DPF, the data processing agreement with Cloudflare provides for the European Commission's standard contractual clauses.  
+For details, please refer to Cloudflare's privacy policy:
+https://www.cloudflare.com/privacypolicy/.
 
 ### Data processing agreement
 We have concluded a data processing agreement (DPA) for the use of the above-mentioned service. This is a contract required by data protection law which ensures that the provider processes the personal data of our website visitors only in accordance with our instructions and in compliance with the GDPR.
@@ -60,7 +65,7 @@ The controller is the natural or legal person who alone or jointly with others d
 Unless a more specific storage period has been stated within this privacy policy, your personal data will remain with us until the purpose for the data processing no longer applies. If you assert a legitimate request for erasure or withdraw your consent to data processing, your data will be erased unless we have other legally permissible reasons for storing your personal data (e.g. retention periods under tax or commercial law); in the latter case, erasure takes place once these reasons no longer apply.
 
 ### General information on the legal bases for data processing on this website
-If you have consented to data processing, we process your personal data on the basis of Art. 6(1)(a) GDPR or Art. 9(2)(a) GDPR, where special categories of data under Art. 9(1) GDPR are processed. In the case of explicit consent to the transfer of personal data to third countries, data processing also takes place on the basis of Art. 49(1)(a) GDPR. If you have consented to the storage of cookies or to access to information on your device (e.g. via device fingerprinting), data processing additionally takes place on the basis of Section 25(1) TTDSG. Consent can be withdrawn at any time. If your data is required for the performance of a contract or to take steps prior to entering into a contract, we process your data on the basis of Art. 6(1)(b) GDPR. Furthermore, we process your data if this is necessary to comply with a legal obligation on the basis of Art. 6(1)(c) GDPR. Data processing may also take place on the basis of our legitimate interest under Art. 6(1)(f) GDPR. The following paragraphs of this privacy policy provide information on the legal bases relevant in each individual case.
+If you have consented to data processing, we process your personal data on the basis of Art. 6(1)(a) GDPR or Art. 9(2)(a) GDPR, where special categories of data under Art. 9(1) GDPR are processed. In the case of explicit consent to the transfer of personal data to third countries, data processing also takes place on the basis of Art. 49(1)(a) GDPR. If you have consented to the storage of cookies or to access to information on your device (e.g. via device fingerprinting), data processing additionally takes place on the basis of Section 25(1) TDDDG. Consent can be withdrawn at any time. If your data is required for the performance of a contract or to take steps prior to entering into a contract, we process your data on the basis of Art. 6(1)(b) GDPR. Furthermore, we process your data if this is necessary to comply with a legal obligation on the basis of Art. 6(1)(c) GDPR. Data processing may also take place on the basis of our legitimate interest under Art. 6(1)(f) GDPR. The following paragraphs of this privacy policy provide information on the legal bases relevant in each individual case.
 
 ### Recipients of personal data
 In the course of our business activities, we work with various external parties. In some cases, this also requires the transfer of personal data to these external parties. We only pass on personal data to external parties if this is necessary for the performance of a contract, if we are legally obliged to do so (e.g. passing on data to tax authorities), if we have a legitimate interest in passing on the data under Art. 6(1)(f) GDPR or if another legal basis permits the data to be passed on. When using processors, we only pass on our customers' personal data on the basis of a valid data processing agreement. In the case of joint processing, a joint processing agreement is concluded.
@@ -96,24 +101,50 @@ If SSL/TLS encryption is activated, the data you transmit to us cannot be read b
 ### Objection to promotional emails
 We hereby object to the use of contact details published as part of the legal notice obligation for the purpose of sending advertising and information material that has not been expressly requested. The operators of these pages expressly reserve the right to take legal action in the event of the unsolicited sending of advertising information, for example through spam emails.
 
-## 4. Data collection on this website: cookies
-Our web pages use so-called "cookies". Cookies are small data packets and do not cause any damage to your device. They are stored on your device either temporarily for the duration of a session (session cookies) or permanently (permanent cookies). Session cookies are automatically deleted at the end of your visit. Permanent cookies remain stored on your device until you delete them yourself or your web browser deletes them automatically.  
-Cookies may originate from us (first-party cookies) or from third-party companies (so-called third-party cookies). Third-party cookies enable the integration of certain services of third-party companies within websites (e.g. cookies for processing payment services).  
-Cookies have various functions. Many cookies are technically necessary, as certain website functions would not work without them (e.g. the shopping cart function or the display of videos). Other cookies may be used to evaluate user behaviour or for advertising purposes.  
-Cookies that are required to carry out the electronic communication process, to provide certain functions requested by you (e.g. for the shopping cart function) or to optimise the website (e.g. cookies to measure the web audience) (necessary cookies) are stored on the basis of Art. 6(1)(f) GDPR, unless another legal basis is stated. The website operator has a legitimate interest in storing necessary cookies for the technically error-free and optimised provision of its services. If consent to the storage of cookies and comparable recognition technologies has been requested, processing takes place exclusively on the basis of this consent (Art. 6(1)(a) GDPR and Section 25(1) TTDSG); consent can be withdrawn at any time.  
-You can set your browser so that you are informed about the setting of cookies and only allow cookies in individual cases, exclude the acceptance of cookies for certain cases or in general, and activate the automatic deletion of cookies when the browser is closed. If cookies are deactivated, the functionality of this website may be limited.  
-You can find out which cookies and services are used on this website in this privacy policy.  
+## 4. Data collection on this website
+
+### Cookies
+This website itself does not set any cookies. The analysis programs Umami and Cloudflare Web Analytics do not use cookies either.  
+Cookies are small data packets that are stored on your device. Should individual cookies become technically necessary in the future, for example to defend against attacks, they will be stored on the basis of Art. 6(1)(f) GDPR and Section 25(2) TDDDG.  
+You can set your browser so that you are informed about the setting of cookies, only allow cookies in individual cases or exclude them in general.
 
 ### Enquiries by email, telephone or fax
 If you contact us by email, telephone or fax, your enquiry including all personal data arising from it (name, enquiry) will be stored and processed by us for the purpose of handling your request. We do not pass on this data without your consent.  
 This data is processed on the basis of Art. 6(1)(b) GDPR if your enquiry is related to the performance of a contract or is necessary to take steps prior to entering into a contract. In all other cases, processing is based on our legitimate interest in the effective handling of enquiries addressed to us (Art. 6(1)(f) GDPR) or on your consent (Art. 6(1)(a) GDPR) if this has been requested; consent can be withdrawn at any time.  
 The data you send to us via contact enquiries remains with us until you ask us to erase it, withdraw your consent to its storage or the purpose for storing the data no longer applies (e.g. once your request has been dealt with). Mandatory statutory provisions, in particular statutory retention periods, remain unaffected.
 
-## 5. Plugins and tools: Google Fonts (local hosting)
-This site uses so-called Google Fonts, provided by Google, for the uniform display of fonts. The Google Fonts are installed locally. No connection to Google servers is established in the process.  
-You can find further information about Google Fonts at https://developers.google.com/fonts/faq and in Google's privacy policy: https://policies.google.com/privacy?hl=en.
+### Contact via WhatsApp
+We offer you the option of contacting us via WhatsApp. The provider is WhatsApp Ireland Limited, Merrion Road, Dublin 4, D04 X2K5, Ireland. The button on this website is a simple link. Data is only transferred to WhatsApp when you click on it.  
+Message content on WhatsApp is end-to-end encrypted. However, WhatsApp receives communication metadata (e.g. sender, recipient and time) and may also process it within the Meta group and in the USA.  
+We process your message on the basis of Art. 6(1)(b) GDPR if your enquiry is related to a contract, and otherwise on the basis of our legitimate interest in fast communication (Art. 6(1)(f) GDPR). You can contact us by email or telephone instead at any time.  
+For details, please refer to WhatsApp's privacy policy:
+https://www.whatsapp.com/legal/privacy-policy-eea.
 
-### Font Awesome (local hosting)
-This site uses Font Awesome for the uniform display of fonts. Font Awesome is installed locally. No connection to servers of Fonticons, Inc. is established in the process.
-You can find further information about Font Awesome in the privacy policy for Font Awesome at:
-https://fontawesome.com/privacy.
+### Link to Instagram and short links
+This website links to our profile on Instagram. The provider is Meta Platforms Ireland Limited, Merrion Road, Dublin 4, D04 X2K5, Ireland. This is a simple link, not an embedded plugin. Data is only transferred to Instagram when you click on it.  
+The links to WhatsApp and Instagram run via our short link service at krcke.de, which forwards you directly. This service is also delivered via Cloudflare. For technical reasons, your IP address is processed in the process; we ourselves do not log the visits. The legal basis is Art. 6(1)(f) GDPR; our legitimate interest lies in permanently valid links that are easy to maintain.  
+For details, please refer to Instagram's privacy policy:
+https://privacycenter.instagram.com/policy/.
+
+## 5. Analysis tools
+
+### Umami
+This website uses the open source software Umami to statistically evaluate the use of the website. We operate Umami ourselves on our own hardware at umami.diekruecke.cloud. The analysis data is not passed on to the makers of Umami. The connection to our server runs via Cloudflare's network (see the section "Hosting"); your IP address is processed in the process.  
+When you access a page, your browser loads a script from this server and transmits the following data:
+
+- page accessed, page title and previously visited page (referrer)
+- browser, operating system and device type
+- screen resolution and browser language
+- approximate location (country, region, city), derived from the IP address
+- time of access
+- clicks on the contact buttons (e.g. email, telephone, WhatsApp or Instagram), but not the content of your messages
+
+Umami does not use cookies. In order to assign several page views to one visit, Umami creates a pseudonymous identifier from the IP address, browser identification and a regularly changing additional value (salt). The IP address itself is not stored in the analysis database. The data is not matched with other data sources.  
+The processing takes place on the basis of Art. 6(1)(f) GDPR. We have a legitimate interest in understanding the use of our website and improving our offering. You can object to this processing at any time on grounds relating to your particular situation (Art. 21 GDPR); a message to the contact details given above is sufficient.  
+The analysis data is stored until it is no longer required for statistical evaluation.
+
+### Cloudflare Web Analytics
+This website additionally uses Cloudflare Web Analytics, a service of Cloudflare, Inc. (for the address, see the section "Hosting"). We use it to measure page views and loading times.  
+When you access a page, your browser loads a script from static.cloudflareinsights.com and transmits measurements of loading time and rendering as well as information about the page accessed to Cloudflare. For technical reasons, your IP address is also transmitted in the process.  
+According to Cloudflare, the service uses neither cookies nor your browser's local storage and does not create a "fingerprint" of individual persons based on IP address or browser identification.  
+The processing takes place on the basis of Art. 6(1)(f) GDPR. We have a legitimate interest in a fast and error-free website. The information on transfers to the USA in the section "Hosting" and on the right to object applies accordingly.
