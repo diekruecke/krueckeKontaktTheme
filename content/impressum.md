@@ -9,7 +9,7 @@ Angaben gemäß § 5 TMG
 Robin Schröter  
 DieKruecke  
 Krähenburgstr. 23  
-7224 Singen am Htwl.  
+78224 Singen am Htwl.  
 
 ## Kontakt
 Telefon: {{< data_hide address="+49 176 844 840 67" protocol="tel" >}}  
