@@ -1,0 +1,15 @@
+[back]
+other = "back"
+
+[page_created]
+other = "This page was created on"
+
+[page_modified]
+other = "and last modified on:"
+
+# Go date format, see https://gohugo.io/functions/time/format/
+[date_format]
+other = "2 Jan 2006 at 15:04"
+
+[language_switch]
+other = "Change language"

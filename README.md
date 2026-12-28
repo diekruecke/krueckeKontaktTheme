@@ -46,6 +46,47 @@ hugo mod get -u
 
 ---
 
+## Mehrsprachigkeit
+
+Das Theme unterstützt Deutsch (Standard, unter `/`) und Englisch (unter `/en/`).
+
+- Sprachen richtet jede Seite in ihrer eigenen `hugo.toml` ein (Beispiel unten). Sie stehen absichtlich nicht in der `hugo.toml` des Themes: Hugo würde sie sonst in alle Seiten übernehmen und dort die deutschen Adressen nach `/de/` verschieben.
+- Englisches Impressum und englische Datenschutzerklärung liegen in `content_en/` und werden erst durch den Mount in der `hugo.toml` der Seite eingebunden. In `content/` würden sie bei Seiten ohne Spracheinstellung die deutschen Texte ersetzen, weil Hugo dort Englisch als Standard annimmt.
+- Eigene englische Inhalte einer Seite liegen neben der deutschen Datei mit der Endung `.en.md`, z. B. `content/_index.en.md`.
+- Feste Texte der Layouts stehen in `i18n/de.toml` und `i18n/en.toml`.
+- Der Sprachumschalter erscheint automatisch auf jeder Seite, die eine Übersetzung hat.
+
+```toml
+defaultContentLanguage = 'de'
+
+[languages]
+  [languages.de]
+    weight = 1
+    languageCode = 'de-DE'
+
+  [languages.en]
+    weight = 2
+    languageCode = 'en'
+    copyright = "&copy; 2026 DieKruecke | [Terms and Conditions (German)](/agb.pdf) | [Withdrawal Form (German)](/widerrufsformular.pdf) | [Legal Notice](/en/legal-notice/) | [Privacy Policy](/en/privacy-policy/)"
+
+    [languages.en.params]
+      subtitle = "Audio Engineering | Touring | Project Management"
+      socialmedia_hinweis = "Social media is not actively used"
+      description = "DieKruecke – professional event technology, touring and project management for events of any size. Reliable, experienced and tailored to your needs – get in touch now!"
+
+[module]
+  [[module.mounts]]
+    source = 'content'
+    target = 'content'
+
+  [[module.mounts]]
+    source = 'themes/krueckeKontaktTheme/content_en'
+    target = 'content'
+    lang = 'en'
+```
+
+---
+
 ## Buttons
 
 Standard Buttons

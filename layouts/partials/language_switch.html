@@ -1,0 +1,10 @@
+{{- /* Zeigt Links zu den Übersetzungen der aktuellen Seite. Ohne Übersetzung bleibt die Ausgabe leer. */ -}}
+{{- $names := dict "de" "Deutsch" "en" "English" -}}
+{{- if .IsTranslated }}
+  <nav class="language_switch" aria-label="{{ i18n "language_switch" }}">
+    {{- range .Translations }}
+      {{- $lang := .Language.Lang }}
+      <a href="{{ .RelPermalink }}" lang="{{ $lang }}" hreflang="{{ $lang }}" data-umami-event="language_{{ $lang }}">{{ index $names $lang | default (upper $lang) }}</a>
+    {{- end }}
+  </nav>
+{{- end }}
