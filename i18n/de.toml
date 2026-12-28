@@ -16,12 +16,3 @@ other = "Sprache wechseln"
 
 [vcard_hint_ios]
 other = "Danach in der Kontaktkarte unten „Neuen Kontakt erstellen“ antippen."
-
-[vcard_qr_show]
-other = "Aufs Handy per QR-Code"
-
-[vcard_qr_hint]
-other = "Mit der Handykamera scannen und den Kontakt sichern."
-
-[vcard_qr_alt]
-other = "QR-Code mit den Kontaktdaten"

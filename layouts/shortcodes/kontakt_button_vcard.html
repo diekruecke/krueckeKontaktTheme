@@ -3,13 +3,6 @@
 {{- $text := .Get "text" -}}
 {{- $vcard := resources.Get "vcard/robin_schroeter.vcf" -}}
 
-{{- /* Der QR-Code enthält nur die wichtigsten Felder, damit er klein und gut scannbar bleibt. */ -}}
-{{- $lines := slice -}}
-{{- range findRE `(?m)^(BEGIN|VERSION|N|FN|ORG|TEL|EMAIL|URL|END)[;:].*$` $vcard.Content -}}
-  {{- $lines = $lines | append (strings.TrimSpace .) -}}
-{{- end -}}
-{{- $qr := images.QR (delimit $lines "\r\n") (dict "level" "medium" "scale" 6 "targetDir" "vcard") -}}
-
 {{- /* Kein download-Attribut: Sonst lädt das iPhone die Datei nur herunter, statt die Kontaktkarte zu öffnen. */ -}}
 <a
   class="link link-{{ $type }}"
@@ -23,8 +16,3 @@
   {{ $text | emojify }}
 </a>
 <p class="vcard_hint_ios">{{ i18n "vcard_hint_ios" }}</p>
-<details class="vcard_qr">
-  <summary data-umami-event="{{ $type }}_qr">{{ i18n "vcard_qr_show" }}</summary>
-  <img src="{{ $qr.RelPermalink }}" width="{{ $qr.Width }}" height="{{ $qr.Height }}" alt="{{ i18n "vcard_qr_alt" }}" loading="lazy">
-  <p>{{ i18n "vcard_qr_hint" }}</p>
-</details>
