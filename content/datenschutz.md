@@ -46,7 +46,7 @@ Die verantwortliche Stelle für die Datenverarbeitung auf dieser Website ist:
 Robin Schröter  
 DieKruecke  
 Krähenburgstr. 23  
-7224 Singen am Htwl.  
+78224 Singen am Htwl.  
 Telefon: {{< data_hide address="+49 176 844 840 67" protocol="tel" >}}  
 E-Mail: {{< data_hide "info@diekruecke.de" >}}  
 
