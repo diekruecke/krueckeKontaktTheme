@@ -2,8 +2,6 @@
 title = 'Privacy Policy'
 date = 2023-11-15T16:39:25Z
 draft = false
-
-# Übersetzung von content/datenschutz.md (Entwurf, Commit b6c098e). Nur zusammen mit der deutschen Fassung veröffentlichen.
 slug = 'privacy-policy'
 +++
 
