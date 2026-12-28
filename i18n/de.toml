@@ -13,3 +13,6 @@ other = "2 Jan 2006 um 15:04 Uhr"
 
 [language_switch]
 other = "Sprache wechseln"
+
+[vcard_hint_ios]
+other = "Danach in der Kontaktkarte unten „Neuen Kontakt erstellen“ antippen."

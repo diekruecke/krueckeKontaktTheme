@@ -1,31 +1,18 @@
-{{ $type := .Get ( "type" ) }}
-{{ $href := .Get ( "href" ) }}
-{{ $target := .Get ( "target" ) }}
-{{ $title := .Get ( "title" ) }}
-{{ $text := .Get ( "text" ) }}
-{{ $icon := .Get ( "type" ) }}
-<script>
-  function appleOrNot() {
-    var userAgent = navigator.userAgent || navigator.vendor || window.opera;
-    if (/iPad|iPhone|Mac|iPod/.test(userAgent) && !window.MSStream) {
-      window.location = "/vcard/robin_schroeter_apple.vcf";
-    } else {
-      window.location = "/vcard/robin_schroeter.vcf";
-    }
-  }
-  console.log("Plattform: " + navigator.platform);
-</script>
+{{- $type := .Get "type" -}}
+{{- $title := .Get "title" -}}
+{{- $text := .Get "text" -}}
+{{- $vcard := resources.Get "vcard/robin_schroeter.vcf" -}}
+
+{{- /* Kein download-Attribut: Sonst lädt das iPhone die Datei nur herunter, statt die Kontaktkarte zu öffnen. */ -}}
 <a
   class="link link-{{ $type }}"
-  href="javascript:void(0)"
-  onclick="appleOrNot()"
-  target="{{ $target }}"
+  href="{{ $vcard.RelPermalink }}"
   {{ with $title }}title="{{ . }}"{{ end }}
-  rel="me noopener noreferrer"
   data-umami-event="{{ $type }}_button"
 >
-  {{- with $icon -}}
+  {{- with $type -}}
     <span class='icon-mr1'>{{ partial "icon.html" . }}</span>
   {{- end -}}
   {{ $text | emojify }}
 </a>
+<p class="vcard_hint_ios">{{ i18n "vcard_hint_ios" }}</p>

@@ -246,3 +246,21 @@ img.kontakt {
   border-radius: 9999px;
   margin-bottom: 0rem;
 }
+
+.vcard_hint_ios {
+  display: none;
+
+  max-width: 300px;
+
+  margin: 0 auto 0.75rem;
+
+  color: var.$neutral_400;
+  font-size: 0.875rem;
+}
+
+// Diese Eigenschaft kennen nur Browser auf iPhone und iPad.
+@supports (-webkit-touch-callout: none) {
+  .vcard_hint_ios {
+    display: block;
+  }
+}
