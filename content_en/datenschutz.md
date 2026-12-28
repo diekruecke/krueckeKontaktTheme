@@ -3,7 +3,7 @@ title = 'Privacy Policy'
 date = 2023-11-15T16:39:25Z
 draft = false
 
-# Übersetzung von content/datenschutz.md (Entwurf, Commit 067e7c2). Nur zusammen mit der deutschen Fassung veröffentlichen.
+# Übersetzung von content/datenschutz.md (Entwurf, Commit b6c098e). Nur zusammen mit der deutschen Fassung veröffentlichen.
 slug = 'privacy-policy'
 +++
 
@@ -141,7 +141,7 @@ When you access a page, your browser loads a script from this server and transmi
 
 Umami does not use cookies. In order to assign several page views to one visit, Umami creates a pseudonymous identifier from the IP address, browser identification and a regularly changing additional value (salt). The IP address itself is not stored in the analysis database. The data is not matched with other data sources.  
 The processing takes place on the basis of Art. 6(1)(f) GDPR. We have a legitimate interest in understanding the use of our website and improving our offering. You can object to this processing at any time on grounds relating to your particular situation (Art. 21 GDPR); a message to the contact details given above is sufficient.  
-The analysis data is stored until it is no longer required for statistical evaluation.
+The analysis data is stored for 12 months and then deleted.
 
 ### Cloudflare Web Analytics
 This website additionally uses Cloudflare Web Analytics, a service of Cloudflare, Inc. (for the address, see the section "Hosting"). We use it to measure page views and loading times.  
