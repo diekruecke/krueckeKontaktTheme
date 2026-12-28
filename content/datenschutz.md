@@ -5,14 +5,13 @@ draft = false
 
 # ENTWURF: Wortlaut vor Veröffentlichung rechtlich prüfen lassen.
 # Vom Betreiber am 28.12.2026 bestätigt: Umami läuft auf eigener Hardware, Cloudflare Web Analytics
-# ist eingeschaltet, krcke.de protokolliert nichts.
+# ist eingeschaltet, krcke.de protokolliert nichts, Umami-Daten werden 12 Monate aufbewahrt.
 # Offene Annahmen (dieser Block erscheint nicht auf der Website):
 # [A1] Die eigene Hardware steht nicht bei einem Hosting-Anbieter.
 # [A2] Das Cloudflare-DPA gilt für das genutzte Konto.
 # [A3] Umami läuft mit Standardeinstellungen: monatlich wechselnder Salt, keine IP-Speicherung,
 #      kein Session-Recorder.
-# [A4] Für Umami-Daten gibt es keine feste Löschfrist.
-# [A5] Umami und Cloudflare Web Analytics stützen sich auf Art. 6 Abs. 1 lit. f DSGVO ohne Einwilligung (§ 25 TDDDG prüfen).
+# [A4] Umami und Cloudflare Web Analytics stützen sich auf Art. 6 Abs. 1 lit. f DSGVO ohne Einwilligung (§ 25 TDDDG prüfen).
 +++
 
 ## 1. Datenschutz auf einen Blick Allgemeine Hinweise
@@ -146,7 +145,7 @@ Beim Aufruf einer Seite lädt Ihr Browser ein Skript von diesem Server und über
 
 Umami verwendet keine Cookies. Um mehrere Aufrufe einem Besuch zuordnen zu können, bildet Umami aus IP-Adresse, Browserkennung und einem regelmäßig wechselnden Zusatzwert (Salt) eine pseudonyme Kennung. Die IP-Adresse selbst wird nicht in der Analysedatenbank gespeichert. Ein Abgleich mit anderen Datenquellen findet nicht statt.  
 Die Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO. Wir haben ein berechtigtes Interesse daran, die Nutzung unserer Website zu verstehen und unser Angebot zu verbessern. Sie können dieser Verarbeitung aus Gründen, die sich aus Ihrer besonderen Situation ergeben, jederzeit widersprechen (Art. 21 DSGVO); eine Nachricht an die oben genannten Kontaktdaten genügt.  
-Die Analysedaten werden gespeichert, bis sie für die statistische Auswertung nicht mehr benötigt werden.
+Die Analysedaten werden 12 Monate gespeichert und danach gelöscht.
 
 ### Cloudflare Web Analytics
 Diese Website nutzt zusätzlich Cloudflare Web Analytics, einen Dienst der Cloudflare, Inc. (Anschrift siehe Abschnitt „Hosting“). Damit messen wir Seitenaufrufe und Ladezeiten.  
