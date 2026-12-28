@@ -13,3 +13,15 @@ other = "2 Jan 2006 at 15:04"
 
 [language_switch]
 other = "Change language"
+
+[vcard_hint_ios]
+other = "Then tap “Create New Contact” at the bottom of the contact card."
+
+[vcard_qr_show]
+other = "Send to your phone by QR code"
+
+[vcard_qr_hint]
+other = "Scan with your phone's camera and save the contact."
+
+[vcard_qr_alt]
+other = "QR code with the contact details"

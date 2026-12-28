@@ -131,22 +131,11 @@ Telefon
 {{< kontakt_button_vcard type="contact" text="Kontakt Speichern" >}}
 ```
 
-<details>
-<summary>V-Card Speicherort</summary>
-   
-- VCard für Apple Systeme (iPhone, iPad, iPod, Mac)
+Eine Datei für alle Geräte: `assets/vcard/robin_schroeter.vcf`, erreichbar unter `/vcard/robin_schroeter.vcf`. Die alte Adresse `/vcard/robin_schroeter_apple.vcf` leitet über `static/_redirects` dorthin weiter.
 
-  ```
-  /vcard/robin_schroeter_apple.vcf
-  ```
-
-- VCard für alle sonstigen Systeme (Windows, Android, alles was nicht als Apple erkannt wird)
-
-  ```
-  /vcard/robin_schroeter.vcf
-  ```
-
-</details>
+- Auf iPhone und iPad erscheint unter dem Button ein kurzer Hinweis zum Speichern.
+- Am Computer lässt sich ein QR-Code aufklappen. Er entsteht beim Build aus Name, Firma, Telefon, E-Mail und Website der vCard. Foto, Adresse, Geburtstag und die Buchhaltungsadresse fehlen darin, damit er gut scannbar bleibt.
+- Die Texte dazu stehen in `i18n/` unter `vcard_…`.
 
 ---
 

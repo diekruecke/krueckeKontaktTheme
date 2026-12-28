@@ -246,3 +246,47 @@ img.kontakt {
   border-radius: 9999px;
   margin-bottom: 0rem;
 }
+.vcard_hint_ios,
+.vcard_qr {
+  display: none;
+
+  max-width: 300px;
+
+  margin: 0 auto 0.75rem;
+
+  color: var.$neutral_400;
+  font-size: 0.875rem;
+}
+
+// Diese Eigenschaft kennen nur Browser auf iPhone und iPad.
+@supports (-webkit-touch-callout: none) {
+  .vcard_hint_ios {
+    display: block;
+  }
+}
+
+// QR-Code nur an Geräten mit Maus oder Touchpad, also am Computer.
+@media (hover: hover) and (pointer: fine) {
+  .vcard_qr {
+    display: block;
+  }
+}
+
+.vcard_qr summary {
+  cursor: pointer;
+}
+
+.vcard_qr img {
+  display: block;
+
+  width: 260px;
+  height: auto;
+
+  margin: 0.75rem auto;
+
+  border-radius: 0.25rem;
+}
+
+.vcard_qr p {
+  margin: 0;
+}
