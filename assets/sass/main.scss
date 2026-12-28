@@ -45,6 +45,23 @@ body {
 //   }
 // }
 
+.language_switch {
+  position: absolute;
+  top: 1.25rem;
+  right: 1.25rem;
+}
+
+.language_switch a {
+  color: var.$neutral_400;
+  font-size: 1rem;
+  padding: 0.5rem;
+}
+
+.language_switch a:hover,
+.language_switch a:focus-visible {
+  color: var.$neutral_100;
+}
+
 div.header-home {
   // border: 1px solid var.$neutral_100;
   margin-bottom: 10px;
